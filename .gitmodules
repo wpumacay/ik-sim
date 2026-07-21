@@ -1,0 +1,6 @@
+[submodule "third_party/mujoco_menagerie"]
+	path = third_party/mujoco_menagerie
+	url = https://github.com/google-deepmind/mujoco_menagerie.git
+[submodule "third_party/mjviser"]
+	path = third_party/mjviser
+	url = https://github.com/mujocolab/mjviser.git
